@@ -1,0 +1,170 @@
+$ ./proje configs/deney3.conf
+[     0.724 ms] [C1] A kilidini aldı
+[     0.837 ms] [C3] A kilidi başkasında, bekliyor
+[     0.857 ms] [C2] B kilidini aldı
+[     0.883 ms] [C4] B kilidi başkasında, bekliyor
+[     0.977 ms] [C5] A kilidi başkasında, bekliyor
+[     2.071 ms] [C1] B kilidi başkasında, bekliyor
+[     2.117 ms] [C2] A kilidi başkasında, bekliyor
+[    10.507 ms] [İZLEYİCİ] KİLİTLENME #1: C1 -[B kilidi]-> C2 -[A kilidi]-> C1
+[    10.509 ms] [İZLEYİCİ] kurban seçildi: C1
+[    10.537 ms] [P1] A kilidi başkasında, bekliyor
+[    10.612 ms] [P3] A kilidi başkasında, bekliyor
+[    10.620 ms] [P2] B kilidi başkasında, bekliyor
+[    10.772 ms] [P4] B kilidi başkasında, bekliyor
+[    12.641 ms] [C1] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[    12.646 ms] [C1] A kilidini bırakıyor
+[    12.808 ms] [C2] A kilidini aldı
+[    12.812 ms] [C2] A kilidini bırakıyor
+[    12.863 ms] [C2] B tamponu boş, kilidi bırakıp bekliyor
+[    12.937 ms] [P1] A kilidini aldı
+[    12.969 ms] [P2] B kilidini aldı
+[    14.093 ms] [P1] B kilidi başkasında, bekliyor
+[    14.232 ms] [P2] A kilidi başkasında, bekliyor
+[    14.918 ms] [C1] A kilidi başkasında, bekliyor
+[    20.730 ms] [İZLEYİCİ] KİLİTLENME #2: P1 -[B kilidi]-> P2 -[A kilidi]-> P1
+[    20.735 ms] [İZLEYİCİ] kurban seçildi: P1
+[    24.620 ms] [P1] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[    24.626 ms] [P1] A kilidini bırakıyor
+[    24.690 ms] [C1] A kilidini aldı
+[    25.976 ms] [C1] B kilidi başkasında, bekliyor
+[    26.943 ms] [P1] A kilidi başkasında, bekliyor
+[    30.945 ms] [İZLEYİCİ] KİLİTLENME #3: C1 -[B kilidi]-> P2 -[A kilidi]-> C1
+[    30.949 ms] [İZLEYİCİ] kurban seçildi: P2
+[    34.753 ms] [P2] KURTARMA: geri çekiliyor, B kilidini bırakacak
+[    34.755 ms] [P2] B kilidini bırakıyor
+[    34.828 ms] [C1] B kilidini aldı
+[    34.830 ms] [C1] B kilidini bırakıyor
+[    34.849 ms] [C1] A tamponu boş, kilidi bırakıp bekliyor
+[    34.919 ms] [P3] A kilidini aldı
+[    34.967 ms] [P4] B kilidini aldı
+[    36.170 ms] [P3] B kilidi başkasında, bekliyor
+[    36.215 ms] [P4] A kilidi başkasında, bekliyor
+[    37.089 ms] [P2] B kilidi başkasında, bekliyor
+[    41.203 ms] [İZLEYİCİ] KİLİTLENME #4: P3 -[B kilidi]-> P4 -[A kilidi]-> P3
+[    41.208 ms] [İZLEYİCİ] kurban seçildi: P3
+[    41.280 ms] [P3] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[    41.285 ms] [P3] A kilidini bırakıyor
+[    41.314 ms] [P4] A kilidini aldı
+[    41.319 ms] [P4] ÜRETTİ: 4 -> B (1/5)
+[    41.352 ms] [P4] ÜRETTİ: 4 -> A (1/5)
+[    41.375 ms] [P4] A kilidini bırakıyor
+[    41.390 ms] [C1] uyandı, A kilidini yeniden aldı
+[    41.393 ms] [C1] A kilidini bırakıyor
+[    41.401 ms] [P4] B kilidini bırakıyor
+[    41.416 ms] [C5] A kilidini aldı
+[    41.435 ms] [C1] A kilidi başkasında, bekliyor
+[    41.445 ms] [P2] B kilidini aldı
+[    42.623 ms] [C5] B kilidi başkasında, bekliyor
+[    42.671 ms] [P2] A kilidi başkasında, bekliyor
+[    43.586 ms] [P3] A kilidi başkasında, bekliyor
+[    51.368 ms] [İZLEYİCİ] KİLİTLENME #5: C5 -[B kilidi]-> P2 -[A kilidi]-> C5
+[    51.371 ms] [İZLEYİCİ] kurban seçildi: C5
+[    51.545 ms] [P4] B kilidi başkasında, bekliyor
+[    53.106 ms] [C5] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[    53.112 ms] [C5] A kilidini bırakıyor
+[    53.158 ms] [P1] A kilidini aldı
+[    54.479 ms] [P1] B kilidi başkasında, bekliyor
+[    55.450 ms] [C5] A kilidi başkasında, bekliyor
+[    61.654 ms] [İZLEYİCİ] KİLİTLENME #6: P1 -[B kilidi]-> P2 -[A kilidi]-> P1
+[    61.659 ms] [İZLEYİCİ] kurban seçildi: P1
+[    64.980 ms] [P1] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[    64.982 ms] [P1] A kilidini bırakıyor
+[    65.112 ms] [C5] A kilidini aldı
+[    66.269 ms] [C5] B kilidi başkasında, bekliyor
+[    67.378 ms] [P1] A kilidi başkasında, bekliyor
+[    71.772 ms] [İZLEYİCİ] KİLİTLENME #7: C5 -[B kilidi]-> P2 -[A kilidi]-> C5
+[    71.777 ms] [İZLEYİCİ] kurban seçildi: C5
+[    76.695 ms] [C5] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[    76.702 ms] [C5] A kilidini bırakıyor
+[    76.891 ms] [P1] A kilidini aldı
+[    78.131 ms] [P1] B kilidi başkasında, bekliyor
+[    79.032 ms] [C5] A kilidi başkasında, bekliyor
+[    81.919 ms] [İZLEYİCİ] KİLİTLENME #8: P1 -[B kilidi]-> P2 -[A kilidi]-> P1
+[    81.924 ms] [İZLEYİCİ] kurban seçildi: P2
+[    84.520 ms] [P2] KURTARMA: geri çekiliyor, B kilidini bırakacak
+[    84.525 ms] [P2] B kilidini bırakıyor
+[    84.602 ms] [C2] uyandı, B kilidini yeniden aldı
+[    84.609 ms] [C2] B kilidini bırakıyor
+[    84.648 ms] [C2] B kilidini aldı
+[    85.897 ms] [C2] A kilidi başkasında, bekliyor
+[    86.774 ms] [P2] B kilidi başkasında, bekliyor
+[    92.158 ms] [İZLEYİCİ] KİLİTLENME #9: P1 -[B kilidi]-> C2 -[A kilidi]-> P1
+[    92.163 ms] [İZLEYİCİ] kurban seçildi: C2
+[    96.363 ms] [C2] KURTARMA: geri çekiliyor, B kilidini bırakacak
+[    96.369 ms] [C2] B kilidini bırakıyor
+[    96.649 ms] [P2] B kilidini aldı
+[    97.976 ms] [P2] A kilidi başkasında, bekliyor
+[    98.631 ms] [C2] B kilidi başkasında, bekliyor
+[   102.398 ms] [İZLEYİCİ] KİLİTLENME #10: P1 -[B kilidi]-> P2 -[A kilidi]-> P1
+[   102.403 ms] [İZLEYİCİ] kurban seçildi: P1
+[   104.183 ms] [P1] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[   104.189 ms] [P1] A kilidini bırakıyor
+[   104.285 ms] [C5] A kilidini aldı
+[   105.448 ms] [C5] B kilidi başkasında, bekliyor
+[   106.437 ms] [P1] A kilidi başkasında, bekliyor
+[   112.596 ms] [İZLEYİCİ] KİLİTLENME #11: C5 -[B kilidi]-> P2 -[A kilidi]-> C5
+[   112.602 ms] [İZLEYİCİ] kurban seçildi: C5
+[   115.955 ms] [C5] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[   115.961 ms] [C5] A kilidini bırakıyor
+[   115.988 ms] [C3] A kilidini aldı
+[   117.329 ms] [C3] B kilidi başkasında, bekliyor
+[   118.248 ms] [C5] A kilidi başkasında, bekliyor
+[   122.753 ms] [İZLEYİCİ] KİLİTLENME #12: C3 -[B kilidi]-> P2 -[A kilidi]-> C3
+[   122.759 ms] [İZLEYİCİ] kurban seçildi: C3
+[   128.007 ms] [C3] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[   128.014 ms] [C3] A kilidini bırakıyor
+[   128.110 ms] [C5] A kilidini aldı
+[   129.449 ms] [C5] B kilidi başkasında, bekliyor
+[   130.295 ms] [C3] A kilidi başkasında, bekliyor
+[   132.895 ms] [İZLEYİCİ] KİLİTLENME #13: C5 -[B kilidi]-> P2 -[A kilidi]-> C5
+[   132.901 ms] [İZLEYİCİ] kurban seçildi: P2
+
+... (ilk kilitlenme ve çözülmesi)
+[     0.724 ms] [C1] A kilidini aldı
+[     0.837 ms] [C3] A kilidi başkasında, bekliyor
+[     0.857 ms] [C2] B kilidini aldı
+[     0.883 ms] [C4] B kilidi başkasında, bekliyor
+[     0.977 ms] [C5] A kilidi başkasında, bekliyor
+[     2.071 ms] [C1] B kilidi başkasında, bekliyor
+[     2.117 ms] [C2] A kilidi başkasında, bekliyor
+[    10.507 ms] [İZLEYİCİ] KİLİTLENME #1: C1 -[B kilidi]-> C2 -[A kilidi]-> C1
+[    10.509 ms] [İZLEYİCİ] kurban seçildi: C1
+[    10.537 ms] [P1] A kilidi başkasında, bekliyor
+[    10.612 ms] [P3] A kilidi başkasında, bekliyor
+[    10.620 ms] [P2] B kilidi başkasında, bekliyor
+[    10.772 ms] [P4] B kilidi başkasında, bekliyor
+[    12.641 ms] [C1] KURTARMA: geri çekiliyor, A kilidini bırakacak
+[    12.646 ms] [C1] A kilidini bırakıyor
+[    12.808 ms] [C2] A kilidini aldı
+[    12.812 ms] [C2] A kilidini bırakıyor
+[    12.863 ms] [C2] B tamponu boş, kilidi bırakıp bekliyor
+[    12.937 ms] [P1] A kilidini aldı
+[    12.969 ms] [P2] B kilidini aldı
+[    14.093 ms] [P1] B kilidi başkasında, bekliyor
+[    14.232 ms] [P2] A kilidi başkasında, bekliyor
+
+... (log kısaltıldı, tamamı 49834 satır)
+
+=== ÖZET ===
+P1     üretilen=184     tüketilen=0       bloke=9 kez, 772.0 ms   kilit bekleme=1511 kez, 56123.3 ms
+P2     üretilen=252     tüketilen=0       bloke=11 kez, 1553.0 ms   kilit bekleme=1579 kez, 54954.4 ms
+P3     üretilen=216     tüketilen=0       bloke=15 kez, 1275.0 ms   kilit bekleme=1551 kez, 55409.7 ms
+P4     üretilen=254     tüketilen=0       bloke=11 kez, 1193.7 ms   kilit bekleme=1580 kez, 55293.5 ms
+C1     üretilen=0       tüketilen=160     bloke=25 kez, 2790.3 ms   kilit bekleme=1501 kez, 54224.0 ms
+C2     üretilen=0       tüketilen=230     bloke=38 kez, 3283.8 ms   kilit bekleme=1584 kez, 53321.3 ms
+C3     üretilen=0       tüketilen=134     bloke=25 kez, 2953.2 ms   kilit bekleme=1476 kez, 54224.6 ms
+C4     üretilen=0       tüketilen=250     bloke=26 kez, 2780.2 ms   kilit bekleme=1595 kez, 53730.0 ms
+C5     üretilen=0       tüketilen=128     bloke=20 kez, 2454.7 ms   kilit bekleme=1460 kez, 54773.3 ms
+Tampon A: eklenen=453 çıkarılan=451 kalan=2 -> TUTARLI, öğe başına tamponda bekleme=288.41 ms, kilit çekişmesi=6917
+Tampon B: eklenen=453 çıkarılan=451 kalan=2 -> TUTARLI, öğe başına tamponda bekleme=288.41 ms, kilit çekişmesi=6920
+
+=== PERFORMANS (60.2 sn) ===
+Üretim hızı             : 15.0 öğe/sn
+Verim                   : 15.0 öğe/sn
+Ortalama bekleme        : 565.387 ms/işlem
+Toplam bloke olma       : 511110.1 ms (dolu/boş 19056.0 + kilit 492054.1)
+Bloke olma oranı        : %94.3
+Kilitlenme              : 5897 kez, 97.89 kez/sn (5897 çözüldü, 0 öğe atıldı)
+Son kilitlenme döngüsü  : C3 -[B kilidi]-> C4 -[A kilidi]-> C3
+CPU kullanımı           : %4.7 (tek çekirdeğe göre)

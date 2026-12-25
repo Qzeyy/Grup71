@@ -1,0 +1,149 @@
+$ ./proje configs/deney4.conf
+[     0.524 ms] [C1] A kilidini aldı
+[     0.551 ms] [C1] A tamponu boş, kilidi bırakıp bekliyor
+[     0.617 ms] [C2] A kilidini aldı
+[     0.620 ms] [C2] A tamponu boş, kilidi bırakıp bekliyor
+[     0.774 ms] [C3] A kilidini aldı
+[     0.784 ms] [C3] A tamponu boş, kilidi bırakıp bekliyor
+[     0.851 ms] [C4] A kilidini aldı
+[     0.855 ms] [C4] A tamponu boş, kilidi bırakıp bekliyor
+[     0.906 ms] [C5] A kilidini aldı
+[     0.909 ms] [C5] A tamponu boş, kilidi bırakıp bekliyor
+[     0.964 ms] [C6] A kilidini aldı
+[     0.972 ms] [C6] A tamponu boş, kilidi bırakıp bekliyor
+[     1.015 ms] [C7] A kilidini aldı
+[     1.019 ms] [C7] A tamponu boş, kilidi bırakıp bekliyor
+[     1.141 ms] [C8] A kilidini aldı
+[     1.151 ms] [C8] A tamponu boş, kilidi bırakıp bekliyor
+[     1.158 ms] [C9] A kilidi başkasında, bekliyor
+[     1.228 ms] [C10] A kilidini aldı
+[     1.234 ms] [C10] A tamponu boş, kilidi bırakıp bekliyor
+[     1.280 ms] [C9] A kilidini aldı
+[     1.281 ms] [C9] A tamponu boş, kilidi bırakıp bekliyor
+[    50.644 ms] [P1] A kilidini aldı
+[    50.672 ms] [P1] ÜRETTİ: 1 -> A (1/5)
+[    50.709 ms] [P2] A kilidi başkasında, bekliyor
+[    50.827 ms] [P3] A kilidi başkasında, bekliyor
+[    50.926 ms] [P1] A kilidini bırakıyor
+[    50.932 ms] [C7] uyandı, A kilidini yeniden aldı
+[    50.939 ms] [C7] TÜKETTİ: 1 <- A (0/5)
+[    50.940 ms] [C7] A kilidini bırakıyor
+[    50.957 ms] [P4] A kilidi başkasında, bekliyor
+[    50.967 ms] [P4] A kilidini aldı
+[    50.970 ms] [P4] ÜRETTİ: 4 -> A (1/5)
+[    50.971 ms] [P4] A kilidini bırakıyor
+[    51.003 ms] [C2] uyandı, A kilidini yeniden aldı
+[    51.011 ms] [C2] TÜKETTİ: 4 <- A (0/5)
+[    51.012 ms] [C2] A kilidini bırakıyor
+[    51.200 ms] [P2] A kilidini aldı
+[    51.207 ms] [P2] ÜRETTİ: 2 -> A (1/5)
+[    51.262 ms] [P2] A kilidini bırakıyor
+[    51.314 ms] [C3] uyandı, A kilidini yeniden aldı
+[    51.322 ms] [C3] TÜKETTİ: 2 <- A (0/5)
+[    51.324 ms] [C3] A kilidini bırakıyor
+[    51.426 ms] [P3] A kilidini aldı
+[    51.433 ms] [P3] ÜRETTİ: 3 -> A (1/5)
+[    51.543 ms] [P3] A kilidini bırakıyor
+[    51.564 ms] [C5] uyandı, A kilidini yeniden aldı
+[    51.615 ms] [C5] TÜKETTİ: 3 <- A (0/5)
+[    51.617 ms] [C5] A kilidini bırakıyor
+[    61.102 ms] [C7] A kilidini aldı
+[    61.108 ms] [C7] A tamponu boş, kilidi bırakıp bekliyor
+[    61.165 ms] [C2] A kilidini aldı
+[    61.167 ms] [C2] A tamponu boş, kilidi bırakıp bekliyor
+[    61.663 ms] [C3] A kilidini aldı
+[    61.669 ms] [C3] A tamponu boş, kilidi bırakıp bekliyor
+[    61.749 ms] [C5] A kilidini aldı
+[    61.755 ms] [C5] A tamponu boş, kilidi bırakıp bekliyor
+[   101.079 ms] [P1] A kilidini aldı
+[   101.088 ms] [P1] ÜRETTİ: 5 -> A (1/5)
+[   101.098 ms] [P4] A kilidi başkasında, bekliyor
+[   101.335 ms] [P1] A kilidini bırakıyor
+[   101.358 ms] [C2] uyandı, A kilidini yeniden aldı
+[   101.361 ms] [C2] TÜKETTİ: 5 <- A (0/5)
+[   101.363 ms] [C2] A kilidini bırakıyor
+[   101.397 ms] [P4] A kilidini aldı
+[   101.403 ms] [P4] ÜRETTİ: 6 -> A (1/5)
+[   101.405 ms] [P4] A kilidini bırakıyor
+[   101.414 ms] [C5] uyandı, A kilidini yeniden aldı
+[   101.423 ms] [C5] TÜKETTİ: 6 <- A (0/5)
+[   101.424 ms] [C5] A kilidini bırakıyor
+[   101.432 ms] [P2] A kilidini aldı
+[   101.439 ms] [P2] ÜRETTİ: 7 -> A (1/5)
+[   101.441 ms] [P2] A kilidini bırakıyor
+[   101.451 ms] [C8] uyandı, A kilidini yeniden aldı
+[   101.512 ms] [C8] TÜKETTİ: 7 <- A (0/5)
+[   101.514 ms] [C8] A kilidini bırakıyor
+[   101.789 ms] [P3] A kilidini aldı
+[   101.792 ms] [P3] ÜRETTİ: 8 -> A (1/5)
+[   101.872 ms] [P3] A kilidini bırakıyor
+[   101.906 ms] [C10] uyandı, A kilidini yeniden aldı
+[   101.914 ms] [C10] TÜKETTİ: 8 <- A (0/5)
+[   101.915 ms] [C10] A kilidini bırakıyor
+[   111.673 ms] [C2] A kilidini aldı
+[   111.714 ms] [C5] A kilidi başkasında, bekliyor
+[   111.732 ms] [C2] A tamponu boş, kilidi bırakıp bekliyor
+[   111.783 ms] [C8] A kilidi başkasında, bekliyor
+[   111.787 ms] [C8] A kilidini aldı
+[   111.789 ms] [C8] A tamponu boş, kilidi bırakıp bekliyor
+[   111.846 ms] [C5] A kilidini aldı
+[   111.853 ms] [C5] A tamponu boş, kilidi bırakıp bekliyor
+[   112.321 ms] [C10] A kilidini aldı
+[   112.327 ms] [C10] A tamponu boş, kilidi bırakıp bekliyor
+[   151.644 ms] [P1] A kilidini aldı
+[   151.651 ms] [P1] ÜRETTİ: 9 -> A (1/5)
+[   151.678 ms] [P2] A kilidi başkasında, bekliyor
+[   151.738 ms] [P4] A kilidi başkasında, bekliyor
+[   151.866 ms] [P1] A kilidini bırakıyor
+[   151.872 ms] [C8] uyandı, A kilidini yeniden aldı
+[   151.877 ms] [C8] TÜKETTİ: 9 <- A (0/5)
+[   151.878 ms] [C8] A kilidini bırakıyor
+[   151.920 ms] [P2] A kilidini aldı
+[   151.923 ms] [P2] ÜRETTİ: 10 -> A (1/5)
+[   151.950 ms] [P2] A kilidini bırakıyor
+[   151.957 ms] [C1] uyandı, A kilidini yeniden aldı
+[   151.965 ms] [C1] TÜKETTİ: 10 <- A (0/5)
+[   151.966 ms] [C1] A kilidini bırakıyor
+[   152.081 ms] [P4] A kilidini aldı
+[   152.088 ms] [P4] ÜRETTİ: 11 -> A (1/5)
+[   152.131 ms] [P3] A kilidi başkasında, bekliyor
+[   152.208 ms] [P4] A kilidini bırakıyor
+[   152.220 ms] [C6] uyandı, A kilidini yeniden aldı
+[   152.227 ms] [C6] TÜKETTİ: 11 <- A (0/5)
+[   152.228 ms] [C6] A kilidini bırakıyor
+[   152.368 ms] [P3] A kilidini aldı
+[   152.375 ms] [P3] ÜRETTİ: 12 -> A (1/5)
+[   152.476 ms] [P3] A kilidini bırakıyor
+[   152.500 ms] [C9] uyandı, A kilidini yeniden aldı
+[   152.508 ms] [C9] TÜKETTİ: 12 <- A (0/5)
+[   152.510 ms] [C9] A kilidini bırakıyor
+[   162.148 ms] [C8] A kilidini aldı
+[   162.153 ms] [C8] A tamponu boş, kilidi bırakıp bekliyor
+
+... (log kısaltıldı, tamamı 40526 satır)
+
+=== ÖZET ===
+P1     üretilen=1193    tüketilen=0       bloke=0 kez, 0.0 ms   kilit bekleme=540 kez, 160.1 ms
+P2     üretilen=1193    tüketilen=0       bloke=0 kez, 0.0 ms   kilit bekleme=522 kez, 169.9 ms
+P3     üretilen=1193    tüketilen=0       bloke=0 kez, 0.0 ms   kilit bekleme=490 kez, 157.9 ms
+P4     üretilen=1193    tüketilen=0       bloke=0 kez, 0.0 ms   kilit bekleme=528 kez, 170.2 ms
+C1     üretilen=0       tüketilen=485     bloke=486 kez, 55271.2 ms   kilit bekleme=23 kez, 0.9 ms
+C2     üretilen=0       tüketilen=489     bloke=490 kez, 55230.4 ms   kilit bekleme=16 kez, 1.1 ms
+C3     üretilen=0       tüketilen=452     bloke=453 kez, 55607.8 ms   kilit bekleme=21 kez, 0.6 ms
+C4     üretilen=0       tüketilen=488     bloke=489 kez, 55236.5 ms   kilit bekleme=23 kez, 1.3 ms
+C5     üretilen=0       tüketilen=503     bloke=504 kez, 55083.1 ms   kilit bekleme=29 kez, 1.0 ms
+C6     üretilen=0       tüketilen=470     bloke=471 kez, 55416.1 ms   kilit bekleme=26 kez, 0.6 ms
+C7     üretilen=0       tüketilen=453     bloke=454 kez, 55594.0 ms   kilit bekleme=20 kez, 0.6 ms
+C8     üretilen=0       tüketilen=478     bloke=479 kez, 55342.3 ms   kilit bekleme=27 kez, 1.1 ms
+C9     üretilen=0       tüketilen=494     bloke=495 kez, 55173.4 ms   kilit bekleme=17 kez, 1.2 ms
+C10    üretilen=0       tüketilen=460     bloke=461 kez, 55524.8 ms   kilit bekleme=20 kez, 1.0 ms
+Tampon A: eklenen=4772 çıkarılan=4772 kalan=0 -> TUTARLI, öğe başına tamponda bekleme=0.14 ms, kilit çekişmesi=2302
+
+=== PERFORMANS (60.2 sn) ===
+Üretim hızı             : 79.2 öğe/sn
+Verim                   : 79.2 öğe/sn
+Ortalama bekleme        : 58.062 ms/işlem
+Toplam bloke olma       : 554147.1 ms (dolu/boş 553479.6 + kilit 667.5)
+Bloke olma oranı        : %65.7
+Kilitlenme              : 0 kez, 0.00 kez/sn (0 çözüldü, 0 öğe atıldı)
+CPU kullanımı           : %3.5 (tek çekirdeğe göre)
