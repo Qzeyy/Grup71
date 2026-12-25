@@ -1,6 +1,7 @@
 /* config.c - Yapılandırma dosyası ayrıştırıcısı.
  *
  * Satır türleri:  A[22]   P1>A   A>C1   B>C3>A   P1:2   t:20   // yorum
+ *                P1>A+B   B+A>C1  (iki tamponu yazılan sırayla kilitler)
  * Dosya üç geçişte okunur: önce tamponlar, sonra bağlantılar, sonra süreler.
  * Böylece satırların dosyadaki sırası önemli olmaz. */
 #include "config.h"
@@ -94,7 +95,30 @@ static const char *parse_buffer(Config *c, char *line)
     return NULL;
 }
 
-/* P1>A, A>C1 veya B>C3>A */
+/* "A" veya "A+B" metnini tampon numaralarına çevirir. Tamponlardan biri
+ * tanımsızsa ya da ikisi aynıysa false döner ve out değişmez. */
+static bool parse_buffer_refs(const Config *c, const char *text, int out[2])
+{
+    char first[256];
+    strcpy(first, text);    /* Satırlar 256 karakteri geçemez, bkz. config_load. */
+
+    int second = NO_BUFFER;
+    char *plus = strchr(first, '+');
+    if (plus != NULL) {
+        *plus = '\0';
+        second = find_buffer(c, plus + 1);
+        if (second == NO_BUFFER)
+            return false;
+    }
+    int index = find_buffer(c, first);
+    if (index == NO_BUFFER || index == second)
+        return false;
+    out[0] = index;
+    out[1] = second;
+    return true;
+}
+
+/* P1>A, A>C1, B>C3>A, P1>A+B veya A+B>C1 */
 static const char *parse_link(Config *c, char *line)
 {
     char *parts[3] = { line, NULL, NULL };
@@ -109,20 +133,21 @@ static const char *parse_link(Config *c, char *line)
     }
 
     const char *name;
-    int input = find_buffer(c, parts[0]);
-    int output = NO_BUFFER;
+    int input[2] = { NO_BUFFER, NO_BUFFER };
+    int output[2] = { NO_BUFFER, NO_BUFFER };
+    bool has_input = parse_buffer_refs(c, parts[0], input);
 
     if (count == 3) {
         name = parts[1];
-        output = find_buffer(c, parts[2]);
-        if (input == NO_BUFFER || output == NO_BUFFER)
+        if (!has_input || !parse_buffer_refs(c, parts[2], output))
             return "tanımsız tampon";
-    } else if (input != NO_BUFFER) {
+        if (input[1] != NO_BUFFER || output[1] != NO_BUFFER)
+            return "tüketip üreten iş parçacığı '+' kullanamaz";
+    } else if (has_input) {
         name = parts[1];                    /* A>C1: tüketici */
     } else {
         name = parts[0];                    /* P1>A: üretici */
-        output = find_buffer(c, parts[1]);
-        if (output == NO_BUFFER)
+        if (!parse_buffer_refs(c, parts[1], output))
             return "tanımsız tampon";
     }
 
@@ -135,8 +160,8 @@ static const char *parse_link(Config *c, char *line)
 
     ThreadConfig *t = &c->threads[c->thread_count++];
     strcpy(t->name, name);
-    t->input = input;
-    t->output = output;
+    memcpy(t->input, input, sizeof input);
+    memcpy(t->output, output, sizeof output);
     t->interval_ms = 0;
     return NULL;
 }

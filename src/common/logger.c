@@ -30,7 +30,7 @@ bool logger_init(const char *path, bool quiet)
 
 void log_event(const char *who, const char *format, ...)
 {
-    char message[256];
+    char message[768];   /* En uzun mesaj, kilitlenme döngüsüdür. */
     va_list args;
 
     /* Metni kilidi almadan hazırla: kritik bölge olabildiğince kısa kalsın. */

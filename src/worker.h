@@ -9,14 +9,14 @@
 
 typedef struct {
     pthread_t thread;
-    BufferUser user;       /* İsim ve bekleme ölçümleri */
-    Buffer *input;         /* Üreticide NULL */
-    Buffer *output;        /* Yalnızca tüketen iş parçacığında NULL */
+    BufferUser user;       /* Kimlik ve bekleme ölçümleri */
+    Buffer *input[2];      /* Üreticide NULL. İkincisi yalnızca A+B>C1 biçiminde dolu */
+    Buffer *output[2];     /* Yalnızca tüketende NULL. İkincisi P1>A+B biçiminde dolu */
     int interval_ms;       /* Üretim aralığı veya tüketim süresi */
     atomic_int *next_item; /* Tüm üreticilerin paylaştığı öğe sayacı */
-    atomic_bool *stop;     /* Program kapanırken true olur */
-    long produced;
-    long consumed;
+    long produced;         /* Tamponlara eklediği öğe */
+    long consumed;         /* Tamponlardan aldığı öğe */
+    long dropped;          /* Kilitlenmeyi çözmek için attığı öğe */
 } Worker;
 
 #endif

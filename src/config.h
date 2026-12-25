@@ -16,14 +16,16 @@ typedef struct {
     int capacity;
 } BufferConfig;
 
-/* input ve output, buffers dizisindeki indislerdir:
- *   P1>A    input = NO_BUFFER, output = A   (üretici)
- *   A>C1    input = A, output = NO_BUFFER   (tüketici)
- *   B>C3>A  input = B, output = A           (tüketip yeniden üreten) */
+/* input ve output, buffers dizisindeki indislerdir; kullanılmayanlar NO_BUFFER olur:
+ *   P1>A     output = {A}              (üretici)
+ *   A>C1     input = {A}               (tüketici)
+ *   B>C3>A   input = {B}, output = {A} (tüketip yeniden üreten)
+ *   P1>A+B   output = {A, B}           (iki kilidi bu sırayla alan üretici)
+ *   B+A>C1   input = {B, A}            (iki kilidi bu sırayla alan tüketici) */
 typedef struct {
     char name[MAX_NAME];
-    int input;
-    int output;
+    int input[2];
+    int output[2];
     int interval_ms;   /* Ayrıştırma sırasında 0 = henüz verilmedi. */
 } ThreadConfig;
 
